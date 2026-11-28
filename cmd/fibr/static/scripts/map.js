@@ -41,7 +41,7 @@ async function loadLeaflet() {
   );
   await addStyle(
     `https://unpkg.com/leaflet.markercluster@${leafletClusterVersion}/dist/MarkerCluster.Default.css`,
-    "sha512-xxcmHjeZ4DdfmYIFzY4KpLNs0Nup6VRJNznO3ied4pEZomB3gqXv7w+H4Lz6Aw4aWW6ne/0HszGbFztocp3qqw==",
+    "sha512-6ZCLMiYwTeli2rVh3XAPxy3YoR5fVxGdH/pz+KMCzRY2M65Emgkw00Yqmhh8qLGeYQ3LbVZGdmOX9KUjSKr0TA==",
     "anonymous",
   );
   await resolveScript(
