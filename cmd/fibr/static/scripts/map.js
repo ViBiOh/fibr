@@ -30,6 +30,7 @@ async function addStyle(src, integrity, crossorigin) {
 
 async function loadLeaflet() {
   const leafletVersion = "1.9.4";
+  const leafletClusterVersion = "2.0.0";
 
   await addStyle(
     `https://unpkg.com/leaflet@${leafletVersion}/dist/leaflet.css`,
@@ -37,8 +38,8 @@ async function loadLeaflet() {
     "anonymous",
   );
   await addStyle(
-    "https://unpkg.com/leaflet.markercluster@1.5.1/dist/MarkerCluster.Default.css",
-    "sha512-6ZCLMiYwTeli2rVh3XAPxy3YoR5fVxGdH/pz+KMCzRY2M65Emgkw00Yqmhh8qLGeYQ3LbVZGdmOX9KUjSKr0TA==",
+    `https://unpkg.com/leaflet.markercluster@${leafletClusterVersion}/dist/MarkerCluster.Default.css`,
+    "sha512-xxcmHjeZ4DdfmYIFzY4KpLNs0Nup6VRJNznO3ied4pEZomB3gqXv7w+H4Lz6Aw4aWW6ne/0HszGbFztocp3qqw==",
     "anonymous",
   );
   await resolveScript(
@@ -47,8 +48,8 @@ async function loadLeaflet() {
     "anonymous",
   );
   await resolveScript(
-    "https://unpkg.com/leaflet.markercluster@1.5.1/dist/leaflet.markercluster.js",
-    "sha512-+Zr0llcuE/Ho6wXRYtlWypMyWSEMxrWJxrYgeAMDRSf1FF46gQ3PAVOVp5RHdxdzikZXuHZ0soHpqRkkPkI3KA==",
+    `https://unpkg.com/leaflet.markercluster@${leafletClusterVersion}/dist/leaflet.markercluster.js`,
+    "sha512-Dr4BgU7AbyFEYpk3YIbfoNCUe2GdgbBEhq/alOwCsqhlFPhzElt51KbBrmDw1abYiPThRAWbUfaq1zPIWBK8iA==",
     "anonymous",
   );
 }
@@ -86,7 +87,7 @@ async function renderMap(geoURL) {
     return;
   }
 
-  const markers = L.markerClusterGroup({
+  const markers = new MarkerClusterGroup({
     zoomToBoundsOnClick: false,
   });
 
