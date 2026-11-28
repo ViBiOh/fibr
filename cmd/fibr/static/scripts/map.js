@@ -32,6 +32,8 @@ async function loadLeaflet() {
   const leafletVersion = "1.9.4";
   const leafletClusterVersion = "2.0.0";
 
+  // curl script | openssl dgst -sha512 -binary | base64
+
   await addStyle(
     `https://unpkg.com/leaflet@${leafletVersion}/dist/leaflet.css`,
     "sha512-Zcn6bjR/8RZbLEpLIeOwNtzREBAJnUKESxces60Mpoj+2okopSAcSUIUOseddDm0cxnGQzxIR7vJgsLZbdLE3w==",
