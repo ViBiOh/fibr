@@ -10,7 +10,7 @@ require (
 	github.com/ViBiOh/flags v1.7.0
 	github.com/ViBiOh/httputils/v4 v4.90.6
 	github.com/ViBiOh/vignet v0.1.0
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/rabbitmq/amqp091-go v1.17.0
 	github.com/redis/go-redis/v9 v9.24.1
 	github.com/rs/xid v1.6.0
